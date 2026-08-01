@@ -1,0 +1,6 @@
+{
+  "name": "English Verbs Game",
+  "description": "Juego interactivo y educativo de verbos en inglés con estrellas, retroalimentación, pronunciación y tarjetas de estudio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
